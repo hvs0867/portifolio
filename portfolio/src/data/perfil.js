@@ -5,4 +5,5 @@ export const perfil={
     cidade:'Cruz das Almas',
     email:'hebertgaast@gmail.com',
     resumo:'Estou aprendendo React',
+    habilidades:['HTML', 'CSS', 'React','JavaScript', 'Python', 'SQL', 'BootStrap'],
 }
