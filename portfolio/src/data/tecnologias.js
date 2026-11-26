@@ -9,7 +9,6 @@ export const coresDasTecnologias = {
 }
 
 export const tecnologias = [
-  'Todas',
   'React',
   'JavaScript',
   'HTML',
