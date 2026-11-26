@@ -7,3 +7,13 @@ export const coresDasTecnologias = {
   Python: 'violeta',
   SQL: 'teal'
 }
+
+export const tecnologias = [
+  'Todas',
+  'React',
+  'JavaScript',
+  'HTML',
+  'CSS',
+  'Python',
+  'Bootstrap'
+]
