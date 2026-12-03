@@ -1,10 +1,10 @@
 export const perfil={
-    nome:'Hebert Vinicius',
-    usuario:'Hebert',
-    cargo:'estudante',
+    nome:'Hebert Vinicius dos S. da Silva',
+    usuario:'hvs0867',
+    cargo:'Estudante',
     cidade:'Cruz das Almas',
     email:'hebertgaast@gmail.com',
-    resumo:'Estou aprendendo React',
+    resumo:'Estou aprendendo React, python e pretendo me aprofunda um pouco na area de backend',
     habilidades:['HTML', 'CSS', 'React','JavaScript', 'Python', 'SQL', 'BootStrap'],
     formacao: [
     {

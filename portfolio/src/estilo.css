@@ -98,28 +98,28 @@
      ProjetoDetalhe), bolinha do status do Hero, filtro ativo
      (FiltroTecnologias), botão de topo (BotaoTopo), palavra colorida da chamada
      (Home) e o link "pular para o conteúdo" (App). */
-  --destaque: #5eead4;
+  --destaque: #60a5fa;
   /* COR PRINCIPAL AO PASSAR O MOUSE (mais clara). Mudar altera: botão primário
      e botão de topo com o mouse em cima, e qualquer link (a:hover). */
-  --destaque-hover: #99f6e4;
+  --destaque-hover: #93c5fd;
   /* COR PRINCIPAL QUANDO USADA EM TEXTO E LINHAS (no tema claro é mais escura,
      para dar contraste). Mudar altera: links, ponto colorido do logo, do nome
      (Hero) e dos títulos de seção, etiqueta-secao ("01 / sobre"), "//" do
      cargo, link ativo do menu, anel de foco do teclado, spinner, ícone de
      sucesso e endereço da rota. */
-  --destaque-texto: #5eead4;
+  --destaque-texto: #60a5fa;
   /* COR DO TEXTO QUE FICA SOBRE A COR PRINCIPAL. Mudar altera: letras (e
      ícones) do botão primário, do filtro ativo, do botão de topo e do link
      "pular para o conteúdo". */
-  --botao-texto: #0b0f17;
+  --botao-texto: #07111f;
   /* COR PRINCIPAL BEM TRANSPARENTE (fundo suave). Mudar altera: fundo do link
      ativo do menu (Header), do botão curtir ativo (CardProjeto), da mensagem de
      sucesso (Contato), brilho do campo de busca ao clicar e trilho do spinner. */
-  --destaque-suave: rgba(94, 234, 212, 0.1);
+  --destaque-suave: rgba(96, 165, 250, 0.12);
   /* BORDA NA COR PRINCIPAL (meio transparente). Mudar altera a borda de: link
      ativo do menu (Header), curtir ativo (CardProjeto) e mensagem de sucesso
      (Contato). */
-  --destaque-borda: rgba(94, 234, 212, 0.45);
+  --destaque-borda: rgba(96, 165, 250, 0.45);
 
   /* ---- BORDAS ---- */
   /* BORDA DISCRETA. Mudar altera as linhas finas: contorno dos cartões, linha
@@ -156,9 +156,9 @@
   /* ---- DECORAÇÕES DE FUNDO ---- */
   /* COR DO BRILHO no canto do topo. Mudar altera o degradê (da cor até --fundo)
      do Hero (aula 29), do CabecalhoPagina e da NotFound (aula 32). */
-  --degrade-hero: #10303a;
+  --degrade-hero: #162d49;
   /* COR DO "</>" GIGANTE quase invisível no fundo do Hero (Hero, aula 29). */
-  --glifo: rgba(94, 234, 212, 0.05);
+  --glifo: rgba(96, 165, 250, 0.06);
   /* FUNDO DO BLOCO "VAMOS CONVERSAR" (chamada da Home, aula 30). No tema claro
      continua escuro de propósito, para o texto branco ler bem. */
   --contato-fundo: #10303a;
@@ -195,6 +195,14 @@
      e do status do Hero. */
   --etiqueta-neutra-fundo: rgba(255, 255, 255, 0.04);
 
+  --habilidade-html: #ff8178;
+  --habilidade-css: #79c0ff;
+  --habilidade-react: #56d4dd;
+  --habilidade-javascript: #eac54f;
+  --habilidade-python: #a5b4fc;
+  --habilidade-sql: #7ee787;
+  --habilidade-bootstrap: #d2a8ff;
+
   /* ---- SOMBRAS E BRILHOS ---- */
   /* SOMBRA DOS CARTÕES. Mudar altera a sombra de baixo de: Card/CardProjeto
      (aula 29), Formacao, painel de filtros, formulário do Contato, cartões do
@@ -204,13 +212,13 @@
      "Vamos conversar" (chamada da Home) e cartões com cartao--brilho (Contato,
      ProjetoDetalhe). A janela de código do Hero tem o mesmo brilho, mas com cor
      fixa. */
-  --brilho: 0 0 0 1px rgba(94, 234, 212, 0.22),
-    0 30px 70px -30px rgba(94, 234, 212, 0.4);
+  --brilho: 0 0 0 1px rgba(96, 165, 250, 0.24),
+    0 30px 70px -30px rgba(96, 165, 250, 0.42);
   /* BRILHO EM VOLTA DO BOTÃO PRIMÁRIO. Mudar altera a luz embaixo de: botão
      primário (Button, Hero...), filtro ativo (FiltroTecnologias) e botão de
      topo (BotaoTopo). */
-  --brilho-botao: 0 0 0 1px rgba(94, 234, 212, 0.35),
-    0 16px 40px -18px rgba(94, 234, 212, 0.55);
+  --brilho-botao: 0 0 0 1px rgba(96, 165, 250, 0.38),
+    0 16px 40px -18px rgba(96, 165, 250, 0.58);
 }
 
 /* Mesmas variáveis do tema escuro, só com valores para fundo claro: o papel de cada
@@ -232,14 +240,14 @@
 
   /* ---- COR PRINCIPAL (teal) E BOTÕES ---- */
   /* --destaque: no claro é um teal um pouco mais forte, para aparecer no fundo branco */
-  --destaque: #2dd4bf;
-  --destaque-hover: #5eead4;
+  --destaque: #2563eb;
+  --destaque-hover: #1d4ed8;
   /* --destaque-texto: no claro é um teal ESCURO, senão o texto some no fundo claro */
-  --destaque-texto: #0f766e;
+  --destaque-texto: #1d4ed8;
   /* --botao-texto: texto escuro sobre o teal */
   --botao-texto: #0b1f24;
-  --destaque-suave: rgba(45, 212, 191, 0.18);
-  --destaque-borda: rgba(15, 118, 110, 0.4);
+  --destaque-suave: rgba(37, 99, 235, 0.12);
+  --destaque-borda: rgba(29, 78, 216, 0.38);
 
   /* ---- BORDAS ---- */
   --borda: rgba(15, 59, 64, 0.12);
@@ -275,6 +283,14 @@
   --etiqueta-neutra-cor: #1e3a40;
   --etiqueta-neutra-borda: rgba(15, 59, 64, 0.22);
   --etiqueta-neutra-fundo: rgba(15, 59, 64, 0.04);
+
+  --habilidade-html: #c24135;
+  --habilidade-css: #0969da;
+  --habilidade-react: #0e7490;
+  --habilidade-javascript: #8a6700;
+  --habilidade-python: #4338ca;
+  --habilidade-sql: #17803d;
+  --habilidade-bootstrap: #7e22ce;
 
   /* ---- SOMBRAS E BRILHOS ---- */
   /* --sombra-cartao: sombra mais leve e azulada para o fundo claro */
@@ -627,7 +643,7 @@ main > .secao:last-child {
   top: 0;
   z-index: 20;
   background: var(--cabecalho-fundo);
-  backdrop-filter: blur(12px);
+  backdrop-filter: blur(18px) saturate(1.15);
   border-bottom: 1px solid var(--borda);
 }
 
@@ -774,7 +790,11 @@ main > .secao:last-child {
   font-size: 0.9375rem;
   font-weight: 700;
   text-align: center;
-  transition: background 0.15s, border-color 0.15s, color 0.15s;
+  transition: transform 0.18s ease, background 0.18s, border-color 0.18s, color 0.18s, box-shadow 0.18s;
+}
+
+.botao:hover {
+  transform: translateY(-2px);
 }
 
 /* .botao--primario
@@ -842,8 +862,17 @@ main > .secao:last-child {
   padding: 28px;
   background: var(--superficie);
   border: 1px solid var(--borda);
-  border-radius: 20px;
+  border-radius: 16px;
   box-shadow: var(--sombra-cartao);
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.grade-cartoes .cartao:hover,
+.duas-colunas .cartao:hover,
+.sobre .cartao:hover {
+  transform: translateY(-6px);
+  border-color: var(--destaque-borda);
+  box-shadow: var(--brilho), var(--sombra-cartao);
 }
 
 /* .cartao--estreito
@@ -942,6 +971,7 @@ main > .secao:last-child {
 .etiqueta--neutra {
   display: inline-flex;
   align-items: center;
+  gap: 0.45em;
   padding: 3px 10px;
   border: 1px solid var(--etiqueta-neutra-borda);
   border-radius: 999px;
@@ -980,6 +1010,41 @@ main > .secao:last-child {
   color: var(--etiqueta-violeta-cor);
   border-color: var(--etiqueta-violeta-borda);
   background: var(--etiqueta-violeta-fundo);
+}
+
+.lista-etiquetas--habilidades .etiqueta {
+  --cor-habilidade: var(--etiqueta-neutra-cor);
+  color: var(--cor-habilidade);
+  border-color: color-mix(in srgb, var(--cor-habilidade) 45%, transparent);
+  background: color-mix(in srgb, var(--cor-habilidade) 10%, transparent);
+}
+
+.lista-etiquetas--habilidades .etiqueta--habilidade-html {
+  --cor-habilidade: var(--habilidade-html);
+}
+
+.lista-etiquetas--habilidades .etiqueta--habilidade-css {
+  --cor-habilidade: var(--habilidade-css);
+}
+
+.lista-etiquetas--habilidades .etiqueta--habilidade-react {
+  --cor-habilidade: var(--habilidade-react);
+}
+
+.lista-etiquetas--habilidades .etiqueta--habilidade-javascript {
+  --cor-habilidade: var(--habilidade-javascript);
+}
+
+.lista-etiquetas--habilidades .etiqueta--habilidade-python {
+  --cor-habilidade: var(--habilidade-python);
+}
+
+.lista-etiquetas--habilidades .etiqueta--habilidade-sql {
+  --cor-habilidade: var(--habilidade-sql);
+}
+
+.lista-etiquetas--habilidades .etiqueta--habilidade-bootstrap {
+  --cor-habilidade: var(--habilidade-bootstrap);
 }
 
 /* .lista-etiquetas
@@ -1168,7 +1233,7 @@ main > .secao:last-child {
   font-size: clamp(3.5rem, 9vw, 5.75rem);
   line-height: 0.98;
   font-weight: 700;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.045em;
 }
 
 /* .hero h1 span
@@ -1237,8 +1302,8 @@ main > .secao:last-child {
   background: #121826;
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 20px;
-  box-shadow: 0 0 0 1px rgba(94, 234, 212, 0.22),
-    0 30px 70px -30px rgba(94, 234, 212, 0.4);
+  box-shadow: var(--brilho);
+  transform: rotate(0.35deg);
 }
 
 /* .janela__topo

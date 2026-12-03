@@ -8,6 +8,16 @@ export const coresDasTecnologias = {
   SQL: 'teal'
 }
 
+export const coresDasHabilidades = {
+  HTML: 'habilidade-html',
+  CSS: 'habilidade-css',
+  React: 'habilidade-react',
+  JavaScript: 'habilidade-javascript',
+  Python: 'habilidade-python',
+  SQL: 'habilidade-sql',
+  BootStrap: 'habilidade-bootstrap',
+}
+
 export const tecnologias = [
   'React',
   'JavaScript',

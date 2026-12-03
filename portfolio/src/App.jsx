@@ -1,6 +1,16 @@
+import { useEffect } from 'react'
 import { perfil } from './data/perfil.js'
 import { projetos } from './data/projetos.js'
-import { coresDasTecnologias } from './data/tecnologias.js'
+import { coresDasHabilidades } from './data/tecnologias.js'
+import {
+  SiBootstrap,
+  SiCss,
+  SiHtml5,
+  SiJavascript,
+  SiPython,
+  SiReact,
+} from 'react-icons/si'
+import { FiDatabase } from 'react-icons/fi'
 import Header from './components/Header/Header.jsx'
 import Hero from './components/Hero/Hero.jsx'
 import Footer from './components/Footer/Footer.jsx'
@@ -12,7 +22,20 @@ import Icone from './components/Icone/Icone.jsx'
 import Formacao from './components/Formacao/Formacao.jsx'
 import ListaProjetos from './components/ListaProjetos/ListaProjetos.jsx'
 
+const iconesDasTecnologias = {
+  HTML: SiHtml5,
+  CSS: SiCss,
+  React: SiReact,
+  JavaScript: SiJavascript,
+  Python: SiPython,
+  SQL: FiDatabase,
+  BootStrap: SiBootstrap,
+}
+
 function App() {
+  useEffect(() => {
+    document.title = `${perfil.nome} · Portfólio`
+  }, [])
   return (
     <>
       <Header usuario={perfil.usuario} />
@@ -36,12 +59,13 @@ function App() {
             />
             <Card>
               <h3 className="rotulo">Habilidades</h3>
-              <div className="lista-etiquetas lista-etiquetas--grande">
+              <div className="lista-etiquetas lista-etiquetas--grande lista-etiquetas--habilidades">
                 {perfil.habilidades.map((habilidade) => (
                   <Badge
                     key={habilidade}
                     texto={habilidade}
-                    cor={coresDasTecnologias[habilidade]}
+                    cor={coresDasHabilidades[habilidade]}
+                    icone={iconesDasTecnologias[habilidade]}
                   />
                 ))}
               </div>

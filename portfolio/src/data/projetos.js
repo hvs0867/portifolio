@@ -11,12 +11,14 @@ export const projetos = [
     titulo: 'Sistema de um Restaurante',
     descricao: 'Administra um sistema imaginário de um restaurante.',
     tecnologias: ['Python'],
+    repositorio: 'https://github.com/hvs0867/Meus-estudos/tree/2615930c84c3ffe5a3b377d909ff74a8af2bde5a/projetos/Restaurante',
   },
   {
     id: 3,
     titulo: 'RPG de Texto',
     descricao: 'Joguinho de texto com algumas funções.',
     tecnologias: ['Python'],
+    repositorio: 'https://github.com/hvs0867/Meus-estudos/tree/2615930c84c3ffe5a3b377d909ff74a8af2bde5a/projetos/RPG-Python'
   },
   {
     id: 4,
@@ -48,8 +50,8 @@ export const projetos = [
     descricao: 'Esta página, montada só com componentes.',
     detalhes:
       'A primeira versão deste portfólio em React: Header, Perfil, Cards e Footer, cada um com uma responsabilidade.',
-    tecnologias: ['React', 'Bootstrap'],
-    repositorio: 'https://github.com/seu-usuario/mini-portfolio',
+    tecnologias: ['React', 'Bootstrap','HTML', 'CSS'],
+    repositorio: '',
   },
   {
     id: 8,
